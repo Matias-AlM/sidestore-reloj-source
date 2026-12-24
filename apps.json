@@ -6,6 +6,66 @@
   "tintColor": "#F35E1E",
   "iconURL": "https://raw.githubusercontent.com/Matias-AlM/sidestore-reloj-source/main/icon.png",
   "website": "https://github.com/Matias-AlM/sidestore-reloj-source",
-  "apps": [],
+  "apps": [
+    {
+      "name": "LiveContainer + SideStore (reloj)",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "Matías",
+      "subtitle": "SideStore con reloj, derivado personal",
+      "localizedDescription": "LiveContainer con SideStore modificado para instalar y renovar apps con Apple Watch. Derivado personal bajo AGPL-3.0, no es una versión oficial de SideStore ni de LiveContainer.",
+      "iconURL": "https://raw.githubusercontent.com/Matias-AlM/sidestore-reloj-source/main/icon.png",
+      "tintColor": "#F35E1E",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NFCReaderUsageDescription": "The guest app is requesting for this permission.",
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.0.2",
+          "buildVersion": "7",
+          "date": "2026-12-24",
+          "localizedDescription": "Derivado personal de SideStore con reloj.",
+          "downloadURL": "https://github.com/Matias-AlM/sidestore-reloj-source/releases/download/reloj-v0.0.2/LiveContainer-SideStore-reloj-0.0.2.ipa",
+          "size": 34008554,
+          "sha256": "b70c1610018794cf72deed5c26ac969fb4fdace5d404dccf8cec3967d379a17f",
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
   "news": []
 }
