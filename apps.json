@@ -1,0 +1,11 @@
+{
+  "name": "LiveContainer + SideStore (reloj)",
+  "identifier": "com.matiasalm.sidestore-reloj.source",
+  "subtitle": "Derivado personal de SideStore con soporte de Apple Watch",
+  "description": "Fuente de LiveContainer + SideStore con soporte de reloj, derivado personal bajo AGPL-3.0.",
+  "tintColor": "#F35E1E",
+  "iconURL": "https://raw.githubusercontent.com/Matias-AlM/sidestore-reloj-source/main/icon.png",
+  "website": "https://github.com/Matias-AlM/sidestore-reloj-source",
+  "apps": [],
+  "news": []
+}
