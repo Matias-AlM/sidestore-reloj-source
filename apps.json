@@ -55,6 +55,16 @@
       },
       "versions": [
         {
+          "version": "0.0.6",
+          "buildVersion": "14",
+          "date": "2026-12-30",
+          "localizedDescription": "Derivado personal de SideStore con reloj.",
+          "downloadURL": "https://github.com/Matias-AlM/sidestore-reloj-source/releases/download/reloj-v0.0.6/LiveContainer-SideStore-reloj-0.0.6.ipa",
+          "size": 34059392,
+          "sha256": "32b99cf3e2d6cbda27d3d290c989734e197e950bca70f0b749a18d579246d641",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.5",
           "buildVersion": "12",
           "date": "2026-12-30",
